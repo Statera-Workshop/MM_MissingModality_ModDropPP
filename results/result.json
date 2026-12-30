@@ -1,0 +1,17 @@
+{
+ "name": "mmb_moddrop_pp",
+ "group": "MM_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "mean test mAP (RGB-D, RGB only, depth only)",
+ "value": 0.8138,
+ "chance": 0.6794,
+ "first10_loss": 0.66528,
+ "last10_loss": 0.04763,
+ "gpu_h": 0.01,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-30 13:28",
+ "notes": "ModDrop++ (Liu et al. 2022): ModDrop late fusion + dynamic filter scaling (an MLP of the modality-presence code scales every channel of both encoders' last stage) + intra-subject co-training (each sample also seen with both modalities; MSE between the missing-modality and the detached full-modality probabilities, weight 1); 3000 train / 1000 test frames, presence [0.8880000114440918, 0.23399999737739563, 0.1550000011920929]; per condition [0.854, 0.828, 0.759], reference [0.885, 0.707, 0.447]; seed 777"
+}
